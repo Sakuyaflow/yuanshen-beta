@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>源神 · 同济复习室</title>
+<link rel="stylesheet" href="./style.css">
+<script defer src="./courses.js"></script><script defer src="./render.js"></script><script defer src="./app.js"></script>
+</head>
+<body>
+<header><div class="bar"><button class="brand" data-tab="home"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#116a50"/><path d="M6 11l11 5v13L6 24zm24 0-11 5v13l11-5z" fill="#fff"/><path d="M18 3l1.6 4.4L24 9l-4.4 1.6L18 15l-1.6-4.4L12 9l4.4-1.6z" fill="#d1f3ae"/></svg>源神 <small>BETA</small></button>
+<nav><button data-tab="home">课程练习</button><button data-tab="wrong">错题本</button><button data-tab="docs">本地资料</button><button data-tab="me">学习中心</button></nav>
+<button class="light" data-tab="me" id="progress">今日 0 题</button></div></header>
+<main><div id="tips" role="status"></div><div id="view"></div></main>
+<footer><b>好用的复习工具，不锁在付费墙后面。</b><span>同济学生自制 · 非学校官方 · 免费开源 · 无需登录</span><button id="info">使用说明与隐私</button></footer>
+<dialog id="dialog"><button id="close" aria-label="关闭">×</button><div id="panel"></div></dialog>
+<input hidden type="file" id="load" accept=".json"><input hidden type="file" id="docs" multiple accept=".pdf,.txt,.doc,.docx,.ppt,.pptx,.png,.jpeg,.jpg,.xlsx">
+<noscript>请启用 JavaScript 以使用本地练习和进度保存。</noscript>
+</body></html>
